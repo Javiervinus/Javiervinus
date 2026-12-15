@@ -2,7 +2,7 @@
 
 <p>
   <b>Full-Stack Developer</b> &nbsp;·&nbsp; Ecuador &nbsp;·&nbsp;
-  <a href="https://javiervinueza-portfolio.vercel.app">Portfolio</a> &nbsp;·&nbsp;
+  <a href="https://vinus.dev">Portfolio</a> &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/javier-vinueza-08759a74/">LinkedIn</a> &nbsp;·&nbsp;
   <a href="mailto:javiervinus@gmail.com">Email</a>
 </p>
